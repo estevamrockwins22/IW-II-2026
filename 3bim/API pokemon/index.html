@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PokéFinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="pokeball-logo">
+                <span></span>
+            </div>
+
+            <div>
+                <h1>PokéFinder</h1>
+                <p>Explore o mundo Pokémon</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+
+            <h2>Procure um Pokémon</h2>
+
+            <p class="description">
+                Digite o nome ou número do Pokémon para descobrir suas informações.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="pokemonInput"
+                    placeholder="Ex: pikachu ou 25"
+                    autocomplete="off"
+                >
+
+                <button id="searchButton">
+                    🔎 Buscar
+                </button>
+
+            </div>
+
+            <button class="random-button" id="randomButton">
+                🎲 Pokémon aleatório
+            </button>
+
+        </section>
+
+
+        <section class="pokemon-container" id="pokemonContainer">
+
+            <div class="welcome">
+
+                <div class="big-pokeball">
+                    <div class="pokeball-line"></div>
+                    <div class="pokeball-center"></div>
+                </div>
+
+                <h2>Escolha um Pokémon</h2>
+
+                <p>
+                    Pesquise pelo nome ou número da Pokédex para começar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="pokemon-info" id="pokemonInfo">
+
+            <div class="pokemon-header">
+
+                <div>
+                    <span class="pokemon-number" id="pokemonNumber">
+                        #000
+                    </span>
+
+                    <h2 id="pokemonName">
+                        Pokémon
+                    </h2>
+                </div>
+
+                <div class="pokemon-types" id="pokemonTypes">
+                </div>
+
+            </div>
+
+
+            <div class="pokemon-content">
+
+                <div class="pokemon-image-container">
+
+                    <img
+                        id="pokemonImage"
+                        src=""
+                        alt="Pokémon"
+                    >
+
+                </div>
+
+
+                <div class="pokemon-details">
+
+                    <div class="detail">
+                        <span>⚖️ Peso</span>
+                        <strong id="pokemonWeight">-</strong>
+                    </div>
+
+                    <div class="detail">
+                        <span>📏 Altura</span>
+                        <strong id="pokemonHeight">-</strong>
+                    </div>
+
+                    <div class="detail">
+                        <span>🧬 Habilidades</span>
+                        <strong id="pokemonAbilities">-</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="stats">
+
+                <h3>Status</h3>
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>HP</span>
+                        <strong id="hpValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="hpBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>Ataque</span>
+                        <strong id="attackValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="attackBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>Defesa</span>
+                        <strong id="defenseValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="defenseBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>Ataque Especial</span>
+                        <strong id="specialAttackValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="specialAttackBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>Defesa Especial</span>
+                        <strong id="specialDefenseValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="specialDefenseBar"></div>
+                    </div>
+                </div>
+
+
+                <div class="stat">
+                    <div class="stat-header">
+                        <span>Velocidade</span>
+                        <strong id="speedValue">0</strong>
+                    </div>
+
+                    <div class="stat-bar">
+                        <div id="speedBar"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="navigation">
+
+            <button id="previousButton">
+                ← Anterior
+            </button>
+
+            <button id="nextButton">
+                Próximo →
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            PokéFinder © 2026
+        </p>
+
+        <p>
+            Dados fornecidos pela PokéAPI
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
