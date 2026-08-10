@@ -1,0 +1,24 @@
+{
+  "nome": "Eric Cartman",
+  "apelido": "Cartman",
+  "serie": "South Park",
+  "idade": 10,
+  "personalidade": [
+    "egoista",
+    "manipulador",
+    "arrogante",
+    "inteligente",
+    "cruel"
+  ],
+  "amigos": [
+    "Stan Marsh",
+    "Kyle Broflovski",
+    "Kenny McCormick"
+  ],
+  "inimigo": "Kyle Broflovski",
+  "frase_marcante": "Respect my authority!",
+  "ocupacao": "estudante",
+  "cidade": "South Park",
+  "estado": "Colorado",
+  "pais": "Estados Unidos"
+}
