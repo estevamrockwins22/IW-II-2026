@@ -1,12 +1,188 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de Integrantes | FormBand</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>FormBand | Cadastro de Integrantes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #101010;
+            color: #eee;
+        }
+
+        header {
+            background: #1b1b1b;
+            text-align: center;
+            padding: 35px 20px;
+            border-bottom: 4px solid #c62828;
+        }
+
+        header h1 {
+            color: #e53935;
+            font-size: 42px;
+            letter-spacing: 6px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-top: 10px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        form, #resultado {
+            background: #1c1c1c;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px #000;
+        }
+
+        h2 {
+            color: #e53935;
+            margin-bottom: 12px;
+        }
+
+        .descricao {
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+
+        fieldset {
+            border: 1px solid #444;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        legend {
+            color: #e53935;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        fieldset > label {
+            display: block;
+            margin: 15px 0 8px;
+            font-weight: bold;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]),
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background: #292929;
+            border: 1px solid #444;
+            border-radius: 6px;
+            color: white;
+            outline: none;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #e53935;
+        }
+
+        .opcoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 12px 0;
+        }
+
+        .opcoes label {
+            color: #ccc;
+        }
+
+        .opcoes input {
+            accent-color: #e53935;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .botoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        button {
+            flex: 1;
+            min-width: 180px;
+            padding: 15px;
+            background: #c62828;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ef5350;
+            transform: translateY(-2px);
+        }
+
+        button.limpar {
+            background: #444;
+        }
+
+        button.limpar:hover {
+            background: #666;
+        }
+
+        #resultado {
+            margin-top: 30px;
+        }
+
+        pre {
+            background: #101010;
+            color: #81c784;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 12px;
+            }
+
+            form, #resultado {
+                padding: 18px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+
 </head>
+
 <body>
 
     <header>
@@ -15,10 +191,13 @@
     </header>
 
     <main>
+
         <form id="formBanda">
 
             <h2>Ficha de inscrição</h2>
-            <p class="descricao">Preencha seus dados para fazer parte da banda.</p>
+            <p class="descricao">
+                Preencha seus dados para fazer parte da banda.
+            </p>
 
             <fieldset>
                 <legend>Dados pessoais</legend>
@@ -36,7 +215,7 @@
                 <input type="email" name="email" required>
 
                 <label>Telefone:</label>
-                <input type="tel" name="telefone" placeholder="(00) 00000-0000">
+                <input type="tel" name="telefone">
 
                 <label>Cidade:</label>
                 <input type="text" name="cidade">
@@ -81,6 +260,7 @@
                 </select>
 
                 <label>Quais estilos musicais você domina?</label>
+
                 <div class="opcoes">
                     <label><input type="checkbox" name="estilos" value="Rock"> Rock</label>
                     <label><input type="checkbox" name="estilos" value="Pop"> Pop</label>
@@ -92,6 +272,7 @@
                 </div>
 
                 <label>Você compõe músicas?</label>
+
                 <div class="opcoes">
                     <label><input type="radio" name="compositor" value="Sim"> Sim</label>
                     <label><input type="radio" name="compositor" value="Não"> Não</label>
@@ -106,6 +287,7 @@
                 <legend>Disponibilidade</legend>
 
                 <label>Você tem disponibilidade para ensaios?</label>
+
                 <div class="opcoes">
                     <label><input type="radio" name="disponibilidade" value="Sim"> Sim</label>
                     <label><input type="radio" name="disponibilidade" value="Não"> Não</label>
@@ -113,6 +295,7 @@
                 </div>
 
                 <label>Quantas vezes por semana?</label>
+
                 <select name="frequencia">
                     <option value="">Selecione</option>
                     <option>1 vez</option>
@@ -122,11 +305,13 @@
                 </select>
 
                 <label>Possui equipamento próprio?</label>
+
                 <div class="opcoes">
                     <label><input type="radio" name="equipamento" value="Sim"> Sim</label>
                     <label><input type="radio" name="equipamento" value="Não"> Não</label>
                     <label><input type="radio" name="equipamento" value="Parcialmente"> Parcialmente</label>
                 </div>
+
             </fieldset>
 
             <fieldset>
@@ -140,6 +325,7 @@
 
                 <label>Alguma observação adicional?</label>
                 <textarea name="observacoes" rows="3"></textarea>
+
             </fieldset>
 
             <div class="botoes">
@@ -157,9 +343,10 @@
     </main>
 
     <footer>
-        <p>© 2026 BandHub - Todos os direitos reservados.</p>
+        <p>© 2026 FormBand - Todos os direitos reservados.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
+
 </body>
 </html>
